@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Wellness: Protect Against Fraud</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for visual appeal -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom styles and Inter font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Light background */
+            color: #1f2937; /* Dark text */
+        }
+        .section-padding {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+            border-color: #3b82f6;
+        }
+        /* Style for the fixed header */
+        #navbar {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <header id="navbar" class="sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2 text-2xl font-bold text-indigo-600 hover:text-indigo-800 transition duration-300">
+                <i data-lucide="shield-half" class="w-6 h-6"></i>
+                <span>CyberGuard</span>
+            </a>
+            <div class="space-x-6 hidden md:flex font-medium">
+                <a href="#caution" class="text-gray-600 hover:text-indigo-600 transition duration-300">Be Cautious</a>
+                <a href="#recognize" class="text-gray-600 hover:text-indigo-600 transition duration-300">Recognize Fraud</a>
+                <a href="#scammed" class="text-gray-600 hover:text-indigo-600 transition duration-300">Victim Steps</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <a href="#caution" class="block px-4 py-3 text-sm text-gray-700 hover:bg-indigo-50">Be Cautious</a>
+            <a href="#recognize" class="block px-4 py-3 text-sm text-gray-700 hover:bg-indigo-50">Recognize Fraud</a>
+            <a href="#scammed" class="block px-4 py-3 text-sm text-gray-700 hover:bg-indigo-50">Victim Steps</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Home Section -->
+        <section id="home" class="section-padding text-center bg-white rounded-xl shadow-lg mt-8">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-800 mb-4 leading-tight">
+                    Your Guide to <span class="text-indigo-600">Cyber Wellness</span>
+                </h1>
+                <p class="text-xl text-gray-500 mb-8">
+                    In the digital age, awareness is your strongest defense. Learn how to protect yourself and what to do if the worst happens.
+                </p>
+                <a href="#caution" class="px-8 py-3 bg-indigo-600 text-white font-semibold rounded-full hover:bg-indigo-700 transition duration-300 shadow-md transform hover:scale-105 inline-flex items-center space-x-2">
+                    <i data-lucide="arrow-right-circle" class="w-5 h-5"></i>
+                    <span>Start Protecting Today</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Caution & Prevention Section -->
+        <section id="caution" class="section-padding">
+            <h2 class="text-3xl font-bold text-center text-indigo-600 mb-10">
+                <i data-lucide="lock" class="inline-block w-6 h-6 mr-2"></i> How to Be Careful: Essential Cyber Practices
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Card 1: Strong Passwords & MFA -->
+                <div class="card p-6 rounded-xl shadow-md">
+                    <i data-lucide="key-round" class="w-8 h-8 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Strong Authentication</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                        <li>Use long, complex passphrases, not simple passwords.</li>
+                        <li>**Crucial:** Enable Multi-Factor Authentication (MFA) on *all* financial and email accounts. [Image of multi factor authentication diagram]</li>
+                        <li>Never reuse passwords across different services.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Software Updates & Hygiene -->
+                <div class="card p-6 rounded-xl shadow-md">
+                    <i data-lucide="scan" class="w-8 h-8 text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Keep Systems Updated</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                        <li>Always install software, OS, and app updates immediately. They contain security fixes.</li>
+                        <li>Only download apps from official stores (App Store, Google Play).</li>
+                        <li>Use reputable antivirus/anti-malware software.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Information Guarding -->
+                <div class="card p-6 rounded-xl shadow-md">
+                    <i data-lucide="eye-off" class="w-8 h-8 text-red-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Protect Personal Data</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                        <li>Be wary of sharing sensitive personal details (IC/Passport, bank account numbers) online.</li>
+                        <li>Limit what you share on social media, especially information that could answer security questions.</li>
+                        <li>Avoid clicking links or downloading attachments from unknown senders.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recognize Fraud Section -->
+        <section id="recognize" class="section-padding bg-gray-50 rounded-xl">
+            <h2 class="text-3xl font-bold text-center text-red-600 mb-10">
+                <i data-lucide="alert-triangle" class="inline-block w-6 h-6 mr-2"></i> Recognizing Cyber Fraud Schemes
+            </h2>
+            <div class="max-w-4xl mx-auto space-y-6">
+
+                <!-- Phishing -->
+                <div class="card p-6 rounded-xl flex items-start space-x-4 border-l-4 border-l-yellow-500">
+                    <i data-lucide="mail-warning" class="flex-shrink-0 w-8 h-8 text-yellow-600 mt-1"></i>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Phishing & Smishing</h3>
+                        <p class="text-gray-600 text-sm">Fraudulent emails or texts claiming to be from trusted sources (bank, government, tech support). [Image of phishing email example]</p>
+                        <p class="mt-2 font-medium text-red-500 text-sm">**Look out for:** Spelling errors, strange sender addresses, urgent demands to click a link, or requests for your password/OTP.</p>
+                    </div>
+                </div>
+
+                <!-- Impersonation -->
+                <div class="card p-6 rounded-xl flex items-start space-x-4 border-l-4 border-l-blue-500">
+                    <i data-lucide="users" class="flex-shrink-0 w-8 h-8 text-blue-600 mt-1"></i>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Impersonation Scams</h3>
+                        <p class="text-gray-600 text-sm">Scammers pretend to be police, tax officials, or even a relative in distress, demanding immediate payment via unconventional methods (gift cards, crypto).</p>
+                        <p class="mt-2 font-medium text-red-500 text-sm">**The Rule:** Legitimate authorities and institutions **NEVER** demand immediate payment via gift cards or threaten arrest over the phone.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- I've Been Scammed Section -->
+        <section id="scammed" class="section-padding">
+            <h2 class="text-3xl font-bold text-center text-blue-600 mb-10">
+                <i data-lucide="activity" class="inline-block w-6 h-6 mr-2"></i> If You Are a Victim: Immediate Steps
+            </h2>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+                
+                <!-- Card 1: Immediate Financial Steps -->
+                <div class="card p-6 rounded-xl shadow-lg border-t-4 border-t-red-500">
+                    <h3 class="text-2xl font-bold text-red-600 mb-4 flex items-center"><i data-lucide="banknote" class="w-6 h-6 mr-2"></i> Action: Stop Loss</h3>
+                    <ul class="list-disc list-outside text-gray-700 space-y-3 pl-5">
+                        <li>**Stop all communication** with the fraudster immediately.</li>
+                        <li>**Call your bank/financial institution immediately.** Report the fraudulent transaction(s) and request to freeze the compromised account or cards.</li>
+                        <li>If you used a credit card, contact the card issuer to dispute the charge.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Security & Reporting Steps -->
+                <div class="card p-6 rounded-xl shadow-lg border-t-4 border-t-indigo-500">
+                    <h3 class="text-2xl font-bold text-indigo-600 mb-4 flex items-center"><i data-lucide="file-text" class="w-6 h-6 mr-2"></i> Action: Document & Report</h3>
+                    <ul class="list-disc list-outside text-gray-700 space-y-3 pl-5">
+                        <li>**Change all compromised passwords** using a different, clean device if possible. Enable MFA where it wasn't.</li>
+                        <li>**Gather Evidence:** Take screenshots of all messages, emails, and transaction receipts. Note dates and times.</li>
+                        <li>**File a Police Report:** Report the fraud to your local law enforcement. This report is vital for banks and potentially recovering funds.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-6 border-t border-gray-200 mt-10">
+        <div class="container mx-auto px-4 text-center text-gray-500">
+            <p>&copy; 2025 CyberGuard. Stay Safe. Stay Vigilant.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // JavaScript for mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = this.querySelector('i');
+
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.setAttribute('data-lucide', 'x');
+            } else {
+                menu.classList.add('hidden');
+                icon.setAttribute('data-lucide', 'menu');
+            }
+            lucide.createIcons(); // Re-render icons after change
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+                const icon = document.getElementById('mobile-menu-button').querySelector('i');
+                icon.setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                // Get target element
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    // Adjust scroll to account for fixed header height (approx 70px)
+                    const offset = 70; 
+                    const bodyRect = document.body.getBoundingClientRect().top;
+                    const targetRect = target.getBoundingClientRect().top;
+                    const targetPosition = targetRect - bodyRect;
+                    const offsetPosition = targetPosition - offset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
